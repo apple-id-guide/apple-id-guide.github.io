@@ -453,5 +453,12 @@
     "keyword": "instagram怎么开店",
     "intent": "面向想在 Instagram 开店的用户，提供商业账号开通、店铺设置和商品上架的中文教程，承接开店与推广需求。",
     "cta": "social-account"
+  },
+  {
+    "category": "tiktok",
+    "slug": "code-not-received",
+    "keyword": "tiktok验证码收不到",
+    "intent": "用户注册或登录 TikTok 时收不到短信或邮箱验证码，需要排查手机号、网络、地区和短信拦截设置，并寻找可用的账号获取方案。",
+    "cta": "social-account"
   }
 ]

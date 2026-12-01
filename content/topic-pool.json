@@ -460,5 +460,12 @@
     "keyword": "tiktok验证码收不到",
     "intent": "用户注册或登录 TikTok 时收不到短信或邮箱验证码，需要排查手机号、网络、地区和短信拦截设置，并寻找可用的账号获取方案。",
     "cta": "social-account"
+  },
+  {
+    "category": "youtube",
+    "slug": "youtube-premium-cannot-subscribe",
+    "keyword": "youtube premium无法订阅",
+    "intent": "用户想开通 YouTube Premium 但订阅失败，需要排查地区、付款方式和账户状态，并找到可实际完成订阅的购买路径。",
+    "cta": "region-switch"
   }
 ]

@@ -467,5 +467,12 @@
     "keyword": "youtube premium无法订阅",
     "intent": "用户想开通 YouTube Premium 但订阅失败，需要排查地区、付款方式和账户状态，并找到可实际完成订阅的购买路径。",
     "cta": "region-switch"
+  },
+  {
+    "category": "apple-gift-card",
+    "slug": "buy-with-alipay",
+    "keyword": "苹果礼品卡购买支付宝",
+    "intent": "用户想确认能否用支付宝购买苹果礼品卡、哪些正规渠道支持支付宝，以及购买时如何选对区服并避免买错卡。",
+    "cta": "gift-card"
   }
 ]

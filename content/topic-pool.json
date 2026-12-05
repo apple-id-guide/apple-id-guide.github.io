@@ -474,5 +474,12 @@
     "keyword": "苹果礼品卡购买支付宝",
     "intent": "用户想确认能否用支付宝购买苹果礼品卡、哪些正规渠道支持支付宝，以及购买时如何选对区服并避免买错卡。",
     "cta": "gift-card"
+  },
+  {
+    "category": "chatgpt",
+    "slug": "chatgpt-plus-google-play-payment-failed",
+    "keyword": "chatgpt plus 谷歌支付不成功",
+    "intent": "用户已经决定订阅 ChatGPT Plus，但在安卓端用 Google Play 绑定银行卡或余额付款时反复失败，想知道失败原因（地区、卡种、Play 账户国家、余额类型不匹配等），并希望得到一个可落地的替代付款或代充方案，属于临门一脚的付费意图。",
+    "cta": "ai-market"
   }
 ]

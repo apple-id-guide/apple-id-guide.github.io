@@ -481,5 +481,12 @@
     "keyword": "chatgpt plus 谷歌支付不成功",
     "intent": "用户已经决定订阅 ChatGPT Plus，但在安卓端用 Google Play 绑定银行卡或余额付款时反复失败，想知道失败原因（地区、卡种、Play 账户国家、余额类型不匹配等），并希望得到一个可落地的替代付款或代充方案，属于临门一脚的付费意图。",
     "cta": "ai-market"
+  },
+  {
+    "category": "tiktok",
+    "slug": "tiktok-shop-register",
+    "keyword": "tiktok怎么入驻",
+    "intent": "用户想开通TikTok商家或TikTok Shop账号，寻找入驻条件、所需资料和具体注册流程，属于明确的注册与开店意图。",
+    "cta": "social-account"
   }
 ]

@@ -488,5 +488,12 @@
     "keyword": "tiktok怎么入驻",
     "intent": "用户想开通TikTok商家或TikTok Shop账号，寻找入驻条件、所需资料和具体注册流程，属于明确的注册与开店意图。",
     "cta": "social-account"
+  },
+  {
+    "category": "gmail",
+    "slug": "cannot-create-account",
+    "keyword": "gmail无法创建账号",
+    "intent": "用户注册 Gmail 时被提示无法创建账号，想排查原因并找到可执行的解决步骤完成注册",
+    "cta": "google-account"
   }
 ]

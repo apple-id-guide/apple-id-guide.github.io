@@ -495,5 +495,12 @@
     "keyword": "gmail无法创建账号",
     "intent": "用户注册 Gmail 时被提示无法创建账号，想排查原因并找到可执行的解决步骤完成注册",
     "cta": "google-account"
+  },
+  {
+    "category": "apple-gift-card",
+    "slug": "email-delivery-time",
+    "keyword": "苹果礼品卡购买后多久发到邮箱",
+    "intent": "解答购买苹果礼品卡后邮件发货时间、未收到如何处理，承接明确购买意图",
+    "cta": "gift-card"
   }
 ]

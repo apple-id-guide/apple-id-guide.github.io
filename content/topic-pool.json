@@ -502,5 +502,12 @@
     "keyword": "苹果礼品卡购买后多久发到邮箱",
     "intent": "解答购买苹果礼品卡后邮件发货时间、未收到如何处理，承接明确购买意图",
     "cta": "gift-card"
+  },
+  {
+    "category": "apple-id",
+    "slug": "change-email",
+    "keyword": "apple id 怎么更换邮箱",
+    "intent": "用户想把 Apple ID 绑定的邮箱换成新邮箱，常见于注册美区账号前释放旧邮箱、或把账号迁到常用邮箱；教程给出设置内改绑步骤与验证邮件收不到的处理，落点在换区注册美区账号。",
+    "cta": "region-switch"
   }
 ]

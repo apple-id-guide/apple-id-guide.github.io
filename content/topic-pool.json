@@ -509,5 +509,12 @@
     "keyword": "apple id 怎么更换邮箱",
     "intent": "用户想把 Apple ID 绑定的邮箱换成新邮箱，常见于注册美区账号前释放旧邮箱、或把账号迁到常用邮箱；教程给出设置内改绑步骤与验证邮件收不到的处理，落点在换区注册美区账号。",
     "cta": "region-switch"
+  },
+  {
+    "category": "chatgpt",
+    "slug": "chatgpt-plus-country-selection",
+    "keyword": "chatgpt plus 购买 显示选择你的国家地区",
+    "intent": "解决购买 ChatGPT Plus 时结账页要求选择国家/地区、无法继续付款的问题，引导用户完成正确区域与支付方式设置并开通订阅",
+    "cta": "ai-market"
   }
 ]
